@@ -1,0 +1,1 @@
+# openmp-mini-gorev
